@@ -68,6 +68,7 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/sdm845-common/proprietary/vendor/etc/configstore/vpp.configstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/configstore/vpp.configstore.xml \
     vendor/meizu/sdm845-common/proprietary/vendor/etc/data/dsi_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/dsi_config.xml \
     vendor/meizu/sdm845-common/proprietary/vendor/etc/data/netmgr_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/netmgr_config.xml \
+    vendor/meizu/sdm845-common/proprietary/vendor/etc/fp.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/fp.cfg \
     vendor/meizu/sdm845-common/proprietary/vendor/etc/init/android.hardware.bluetooth@1.0-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.0-service-qti.rc \
     vendor/meizu/sdm845-common/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
     vendor/meizu/sdm845-common/proprietary/vendor/etc/init/android.hardware.drm@1.2-service.widevine.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.2-service.widevine.rc \
@@ -170,6 +171,15 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/ipa_fws.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.b04 \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/ipa_fws.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.elf \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/ipa_fws.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.mdt \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.b00 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.b01 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.b02 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.b03 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.b04 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.b05 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.b06 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.b07 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/mzfp64.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/mzfp64.mdt \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/st_fts.ftb:$(TARGET_COPY_OUT_VENDOR)/firmware/st_fts.ftb \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/stm_fts_production_limits.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/stm_fts_production_limits.csv \
     vendor/meizu/sdm845-common/proprietary/vendor/lib/camera/com.qti.sensormodule.ofilm_s5k3t1sp.bin:$(TARGET_COPY_OUT_VENDOR)/lib/camera/com.qti.sensormodule.ofilm_s5k3t1sp.bin \
@@ -385,6 +395,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.gnss@2.0-impl-qti \
     android.hardware.keymaster@3.0-impl-qti \
+    fingerprint.syna.sdm845 \
     vendor.qti.gnss@3.0-impl \
     vendor.qti.hardware.alarm@1.0-impl \
     vendor.qti.hardware.bluetooth_sar@1.0-impl \
@@ -523,6 +534,7 @@ PRODUCT_PACKAGES += \
     libsystem_health_mon \
     libtime_genoff \
     libtinyxml2_1 \
+    libvfmtztransport \
     libvppclient \
     libvpphvx \
     libvpplibrary \
