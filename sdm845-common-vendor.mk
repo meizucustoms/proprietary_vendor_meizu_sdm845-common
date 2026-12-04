@@ -171,6 +171,15 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/cs35l41-dsp1-spk-prot-left.wmfw:$(TARGET_COPY_OUT_VENDOR)/firmware/cs35l41-dsp1-spk-prot-left.wmfw \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/cs35l41-dsp1-spk-prot-right.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/cs35l41-dsp1-spk-prot-right.bin \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/cs35l41-dsp1-spk-prot-right.wmfw:$(TARGET_COPY_OUT_VENDOR)/firmware/cs35l41-dsp1-spk-prot-right.wmfw \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.b00 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.b01 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.b02 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.b03 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.b04 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.b05 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.b06 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.b07 \
+    vendor/meizu/sdm845-common/proprietary/vendor/firmware/image/mzfp64.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/image/mzfp64.mdt \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/ipa_fws.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.b00 \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/ipa_fws.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.b01 \
     vendor/meizu/sdm845-common/proprietary/vendor/firmware/ipa_fws.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/ipa_fws.b02 \
@@ -402,6 +411,7 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.gnss@2.1-impl-qti \
     android.hardware.keymaster@3.0-impl-qti \
+    fingerprint.goodix.sdm845 \
     fingerprint.syna.sdm845 \
     vendor.qti.gnss@4.0-impl \
     vendor.qti.hardware.alarm@1.0-impl \
@@ -469,8 +479,11 @@ PRODUCT_PACKAGES += \
     libgcs \
     libgdtap \
     libgeofencing \
+    libgf_ca \
+    libgf_hal \
     libgnss \
     libgnsspps \
+    libgoodixhwfingerprint \
     libgps.utils \
     libhdr_tm \
     libhexagon_nn_stub \
@@ -548,6 +561,7 @@ PRODUCT_PACKAGES += \
     libsystem_health_mon \
     libtime_genoff \
     libtinyxml2_1 \
+    libvendor.goodix.hardware.biometrics.fingerprint@2.1 \
     libvfmtztransport \
     libvppclient \
     libvpphvx \
