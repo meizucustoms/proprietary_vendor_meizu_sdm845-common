@@ -241,17 +241,9 @@ PRODUCT_PACKAGES += \
     libQSEEComAPI \
     libStDrvInt \
     libVkLayer_q3dtools \
-    libacdb-fts \
-    libacdbloader \
-    libacdbrtac \
-    libadiertac \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
-    libaudcal \
-    libaudio_log_utils \
-    libaudioalsa \
-    libaudioparsers \
     libbluetooth_audio_session_qti \
     libc2d30_bltlib \
     libcdsp_default_listener \
@@ -276,7 +268,6 @@ PRODUCT_PACKAGES += \
     libqmi_csi \
     libqmi_encdec \
     libqmiservices \
-    libqtigef \
     librpmb \
     libsdsprpc \
     libsensorslog \
@@ -286,8 +277,6 @@ PRODUCT_PACKAGES += \
     libsysmon_cdsp_skel \
     libthermalclient \
     libtzdrmgenprov \
-    libasphere \
-    libshoebox \
     vendor.qti.esepowermanager@1.0 \
     com.qti.eeprom.truly_cmb433 \
     com.qti.sensor.imx318 \
@@ -348,7 +337,6 @@ PRODUCT_PACKAGES += \
     com.qti.chi.override \
     libFileMux_proprietary \
     libSensorManagerHAL \
-    libadm \
     libarcsoft_aiscenedetection \
     libarcsoft_beautyshot \
     libarcsoft_dualcam_refocus \
@@ -394,10 +382,6 @@ PRODUCT_PACKAGES += \
     libwfduibcsrc_proprietary \
     libwfduibcsrcinterface_proprietary \
     libwfdutils_proprietary \
-    libbassboostMz \
-    libequalizerMz \
-    liblivemusicMz \
-    libvirtualizerMz \
     vendor.qti.hardware.wifidisplaysession@1.0_vendor \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
     com.qualcomm.qti.dpm.api@1.0_vendor \
@@ -456,7 +440,15 @@ PRODUCT_PACKAGES += \
     libQTEEConnector_vendor \
     libSecureUILib \
     lib_ifaa_tac \
+    libacdb-fts \
+    libacdbloader \
+    libacdbrtac \
+    libadiertac \
     libaoa \
+    libaudcal \
+    libaudio_log_utils \
+    libaudioalsa \
+    libaudioparsers \
     libbatching \
     libbtnv \
     libcacertclient \
@@ -529,6 +521,7 @@ PRODUCT_PACKAGES += \
     libqrtr \
     libqseed3 \
     libqsocket \
+    libqtigef \
     librcc \
     libril-qc-hal-qmi \
     libril-qc-logger \
@@ -578,6 +571,12 @@ PRODUCT_PACKAGES += \
     qtibus \
     qtimutex \
     sensors.ssc \
+    libasphere \
+    libbassboostMz \
+    libequalizerMz \
+    liblivemusicMz \
+    libshoebox \
+    libvirtualizerMz \
     unnhal-acc-adreno \
     unnhal-acc-common \
     unnhal-acc-hvx \
