@@ -13,3 +13,4 @@ logInfoMask=0
 logWarningMask=0
 overrideLogLevels=1
 enableOISOptimization=TRUE
+maxNonHfrFps=60
